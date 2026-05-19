@@ -6,7 +6,7 @@ pydantic>=2.6.1
 openpyxl>=3.1.2
 streamlit>=1.31.1
 scikit-learn>=1.4.0
-plotly>=5.18.0
+plotly>=6.7.0
 python-dateutil>=2.8.2
 
 # Additional dependencies
